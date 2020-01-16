@@ -1,4 +1,4 @@
-- No server; Client event queue loops back to self
+- No server; Client event queue loops back to self; Client side simulates
 - Server distributes events; only client simulates
 - Only Server simulates; Clients do I/O
 - Server simulates; Client do prediction
