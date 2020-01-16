@@ -1,0 +1,6 @@
+- Actual user input
+- (C) Client Engine Input
+- (C) Client Input Abstraction
+- (C) Client Event Store
+- (C) Client Network Layer
+  - Determines Interpolation / Entrapolation
