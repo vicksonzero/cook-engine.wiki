@@ -1,6 +1,11 @@
+- No server; Client event queue loops back to self
 - Server distributes events; only client simulates
 - Only Server simulates; Clients do I/O
 - Server simulates; Client do prediction
   - Server sends state back to Clients; Clients interpolate to server state from client state
 - Server simulates; Client do prediction
   - Server send diff of state to Client; Client interpolate to server state only at diff points
+- Server simulates; Server checks client input validity by keeping state across command frames (several frame)
+- Server simulates; Client predict self by using exact game rules but is blind with remote player inputs
+  - Server sends more relevant state in chunks to Client
+  - Client self state is always sent; Client cancels prediction if server state differs
