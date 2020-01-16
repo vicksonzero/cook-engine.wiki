@@ -1,0 +1,6 @@
+- Server distributes events; only client simulates
+- Only Server simulates; Clients do I/O
+- Server simulates; Client do prediction
+  - Server sends state back to Clients; Clients interpolate to server state from client state
+- Server simulates; Client do prediction
+  - Server send diff of state to Client; Client interpolate to server state only at diff points
