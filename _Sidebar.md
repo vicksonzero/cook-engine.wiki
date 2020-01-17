@@ -6,6 +6,8 @@
   - [Network Game Strategies](Network-Game-Strategies)
   - [Event Queue Structure](Event-Queue-Structure)
   - [High Level Network Messaging Design](High-Level-Network-Messaging-Design)
+- Scripting
+  - [Scripting Literature](Scripting-Literature)
 - Interface
   - [Client Interface Literature](Client-Interface-Literature)
   - [Client Interface Spec](Client-Interface-Spec)
