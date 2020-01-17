@@ -9,3 +9,9 @@
 * https://youtu.be/ScyZjcjTlA4
 * https://youtu.be/W3aieHjyNvw
 * https://youtu.be/W4oZq4tn57w
+
+
+# Others
+
+* https://gafferongames.com/categories/game-networking/
+  * do we stick with tcp or try looking at udp? most likely tcp
