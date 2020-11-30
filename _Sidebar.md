@@ -8,6 +8,8 @@
   - [High Level Network Messaging Design](High-Level-Network-Messaging-Design)
 - Scripting
   - [Scripting Literature](Scripting-Literature)
+- Game AI
+  - [Navmesh Literature](Navmesh-Literature)
 - Interface
   - [Client Interface Literature](Client-Interface-Literature)
   - [Client Interface Spec](Client-Interface-Spec)
