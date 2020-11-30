@@ -1,0 +1,1 @@
+http://antonior-software.blogspot.com/2015/09/a-pathfinding-and-navigation-mesh-3.html?m=1
